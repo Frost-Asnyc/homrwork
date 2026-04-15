@@ -1,0 +1,33 @@
+h1 {
+  color: bisque;
+}
+body {
+  font-size: 16px;
+  background-color: darkred;
+}
+
+h1 {
+  color: bisque;
+  font-weight: bold;
+}
+
+p {
+  font-style: cursive;
+  color:bisque
+}
+img {
+    width: 200px;
+}
+h2 {
+    color: bisque;
+    }
+
+h3 {
+    color:bisque;
+}
+li {
+    color:wheat
+}
+p4 {
+    text-align: bottom right;
+}
